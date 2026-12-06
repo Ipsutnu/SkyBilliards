@@ -1,4 +1,4 @@
-# SkyBilliards 0.2.74
+# SkyBilliards
 
 SkyBilliards adds playable 8-ball pool to Skyrim SE/AE. It supports local play,
 training against the CPU, NPC opponents, and online matches and spectators.
